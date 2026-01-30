@@ -1,0 +1,33 @@
+# Object files
+obj/
+*.o
+*.a
+
+# Executables
+philo
+philosophers
+
+# Debug files
+*.dSYM/
+*.gch
+*.pch
+vgcore.*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Test outputs
+test_results.txt
+*.out
+
+# Temporary files
+*.tmp
+*.temp
